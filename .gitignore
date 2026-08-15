@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+colab_project.zip
+dataset/
+models/*.pth
+.DS_Store
